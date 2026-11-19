@@ -1,5 +1,7 @@
 # tree-sitter-lmscript
 
+Documentation: [Quick reference](https://www.lmctl.com/tools/tree-sitter-lmscript/) | [LLM skill](https://www.lmctl.com/tools/tree-sitter-lmscript/skill.html) | [Guide](https://www.lmctl.com/tools/tree-sitter-lmscript/guide.html) | [Reference](https://www.lmctl.com/tools/tree-sitter-lmscript/reference.html)
+
 Experimental Tree-sitter grammar for LMScript, maintained by the **lmctl-ai
 lmscript team**. MIT, copyright Lattice Systems LLC. This is an analysis/editor
 parser, not the language runtime or a replacement for its checker.
