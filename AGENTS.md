@@ -10,6 +10,7 @@ depends_on: lmctlhq/lmctl-mono, lmctlhq/skills-scripts
 ```
 
 ## Start here
+Open [durable-memory/index.md](durable-memory/index.md) first, then read the chapters relevant to your task.
 
 Read `README.md` (build, injection boundary, planned syntax) and `DIVERGENCES.md` (grammar versus checker boundaries).
 
