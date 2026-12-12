@@ -2,6 +2,13 @@
 
 Experimental tree-sitter grammar for LMScript (analysis and editor parser, not the runtime or checker). `_lmcode_` block bodies are exposed as `lmcode_body` nodes for reparsing with tree-sitter-lmcode.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/tree-sitter-lmscript
+depends_on: lmctlhq/lmctl-mono, lmctlhq/skills-scripts
+```
+
 ## Start here
 
 Read `README.md` (build, injection boundary, planned syntax) and `DIVERGENCES.md` (grammar versus checker boundaries).
