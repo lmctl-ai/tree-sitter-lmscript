@@ -6,7 +6,8 @@ Experimental tree-sitter grammar for LMScript (analysis and editor parser, not t
 
 ```repo-map
 repo: lmctl-ai/tree-sitter-lmscript
-depends_on: lmctlhq/lmctl-mono, lmctlhq/skills-scripts
+depends_on: lmctl-ai/tree-sitter-lmcode, lmctlhq/lmctl-mono, lmctlhq/skills-scripts
+dependents: lmctl-ai/lmok
 ```
 
 ## Start here
